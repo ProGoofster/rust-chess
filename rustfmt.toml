@@ -1,0 +1,8 @@
+# Keep function parameters on the same line when possible
+fn_params_layout = "Compressed"
+
+# Maximum width for function signatures before breaking
+max_width = 120
+
+# Force function signatures to stay on one line when possible
+fn_single_line = true
